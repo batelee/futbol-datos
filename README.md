@@ -10,7 +10,7 @@ Soy Francisco, analista de datos en la industria de seguros y estudiante de Inge
 
 | Fase | Proyecto | Descripción |
 |---|---|---|
-| 0 | [Catálogo de competiciones](lista_competiciones_gratuitas_statsbomb.py) | Explora las 80 temporadas gratuitas de StatsBomb y mide su cobertura (partidos y equipos) para identificar qué torneos sirven para análisis amplios. |
+| 0 | [Catálogo de competiciones](Fase_0_lista_competiciones_gratuitas_statsbomb.py) | Explora las 80 temporadas gratuitas de StatsBomb y mide su cobertura (partidos y equipos) para identificar qué torneos sirven para análisis amplios. |
 
 ## Herramientas
 
